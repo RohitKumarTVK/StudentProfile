@@ -1,0 +1,60 @@
+       <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .loginform form{
+       
+        margin: auto;
+        background-color: tan;
+        box-shadow: 0 10px 10px;
+    }
+    .loginform form fieldset{
+        border : none;
+        margin: 0;
+        padding: 20px;
+
+    }
+
+    .loginform form ,.loginform form fieldset input,button{
+        font-family: Arial;
+        font-size: 35px;
+        margin-top: 2px;
+        margin-bottom: 2px;
+        
+
+
+    }
+    .loginform form legend{
+        background-color: coral;
+        border-top:0 none;
+        color: white;
+        display: table-cell;
+        padding:10px 20px;
+        width: auto;
+
+    }
+    button{
+        border-radius: 3px;
+        background-color: greenyellow;
+    }
+</style>
+<body>
+    <div class="loginform">
+    <form action="#">
+        <legend>Student Profile</legend>
+        <fieldset>
+            <input placeholder="Studentname" type="text">
+            <input placeholder="Course" type="Text">
+            <input placeholder="Age" type="number">
+            <input placeholder="DOB" type="date">
+            <button type="submit">Log in</button>
+        </fieldset>
+    </form>
+
+    </div>
+</body>
+</html>
